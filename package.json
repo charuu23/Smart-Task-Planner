@@ -1,0 +1,15 @@
+
+{
+  "name": "smart-task-planner",
+  "version": "1.0.0",
+  "description": "Full-stack Smart Task Planner assignment with React UI, Node API, and in-memory dependency planning.",
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "dev": "node --watch backend/src/server.js",
+    "test": "node --test backend/test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
